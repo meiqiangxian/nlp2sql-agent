@@ -1,0 +1,8 @@
+{
+  "学号": "student_no",
+  "工号": "teacher_no",
+  "课程编号": "course_code",
+  "课程代码": "course_code",
+  "院系编码": "dept_code",
+  "专业编码": "major_code"
+}

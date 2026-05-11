@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Study RAG Agent Frontend</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="layout">
+      <section class="panel settings">
+        <h1>Agent Chat Frontend</h1>
+        <label>
+          后端地址
+          <input id="apiBase" value="http://127.0.0.1:8001" />
+        </label>
+        <label>
+          Session ID
+          <input id="sessionId" value="s-web-001" />
+        </label>
+        <label>
+          User ID
+          <input id="userId" value="u001" />
+        </label>
+        <label>
+          Tenant ID
+          <input id="tenantId" value="t001" />
+        </label>
+        <button id="createSessionBtn">创建/复用会话</button>
+        <p id="sessionStatus" class="status"></p>
+      </section>
+
+      <section class="panel chat">
+        <div id="messages" class="messages"></div>
+        <form id="chatForm" class="composer">
+          <textarea id="content" placeholder="输入你的问题..." required></textarea>
+          <button type="submit">发送</button>
+        </form>
+        <p id="chatStatus" class="status"></p>
+      </section>
+    </main>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
